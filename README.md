@@ -6,10 +6,10 @@ Sou estudante do **Curso Técnico em Desenvolvimento de Sistemas** no Senac de L
 
 ## Hard Skills
 
-* **Linguagens de Programação (em aprendizado):** JavaScript, C# e PHP
+* **Linguagens de Programação (em aprendizado):** JavaScript e C#
 * **Banco de Dados:** MySQL e MariaDB
 * **Sistemas Operacionais:** Windows e Linux (experiência em testes de diferentes distribuições, com maior vivência em Zorin OS e CachyOS com Hyprland)
-* **Ferramentas e Tecnologias:** Git, GitHub e Pacote Office (básico)
+* **Ferramentas e Tecnologias:** Git, GitHub e Pacote Office (básico em Word, Excel e PowerPoint)
 
 ---
 
@@ -22,6 +22,7 @@ Sou estudante do **Curso Técnico em Desenvolvimento de Sistemas** no Senac de L
 ---
 
 ## Objetivos
+
 * Aprofundar conhecimentos em lógica de programação, estruturas de dados e arquitetura de software.
 * Desenvolver projetos práticos para construir um portfólio sólido.
 * Conquistar a primeira oportunidade no mercado de trabalho (Estágio ou Desenvolvedor Júnior).
