@@ -1,6 +1,6 @@
 # 👨‍💻 Lorenzo Daniel
 
-**`Em busca do Estagio`**
+**`Em busca da primeira oportunidade!`**
 
 Sou Lorenzo! Estudante do **Curso Técnico em Desenvolvimento de Sistemas** no Senac de Limeira - SP. Tenho 18 anos e sou apaixonado pela área de TI e computação. Busco constantemente expandir meus conhecimentos, aprender novas ferramentas e evoluir tecnicamente, encarando cada desafio do início de carreira como uma oportunidade de aprendizado.
 
