@@ -1,6 +1,6 @@
 # Olá, eu sou o Lorenzo! 
 
-Sou estudante do **Curso Técnico em Desenvolvimento de Sistemas** no Senac de Limeira - SP. Tenho 18 anos e sou apaixonado pela área de TI, computação e tecnologia. Busco constantemente expandir meus conhecimentos, aprender novas ferramentas e evoluir tecnicamente, encarando cada desafio do início de carreira como uma oportunidade de aprendizado.
+Sou estudante do **Curso Técnico em Desenvolvimento de Sistemas** no Senac de Limeira - SP. Tenho 18 anos e sou apaixonado pela área de TI e computação. Busco constantemente expandir meus conhecimentos, aprender novas ferramentas e evoluir tecnicamente, encarando cada desafio do início de carreira como uma oportunidade de aprendizado.
 
 ---
 
@@ -25,4 +25,4 @@ Sou estudante do **Curso Técnico em Desenvolvimento de Sistemas** no Senac de L
 
 * Aprofundar conhecimentos em lógica de programação, estruturas de dados e arquitetura de software.
 * Desenvolver projetos práticos para construir um portfólio sólido.
-* Conquistar a primeira oportunidade no mercado de trabalho (Estágio ou Desenvolvedor Júnior).
+* Conquistar a primeira oportunidade no mercado de trabalho (Estágio).
