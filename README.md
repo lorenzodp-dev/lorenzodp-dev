@@ -19,7 +19,7 @@ Sou Lorenzo! Estudante do **Curso Técnico em Desenvolvimento de Sistemas** no S
   title="GitHub Stats"
   height="200"
   style="padding-right: 10px;"
-  src="https://github-stats-extended.vercel.app/api?username=lorenzodp-dev&show_icons=true&theme=tokyonight&locale=pt-br"
+  src="https://github-stats-extended.vercel.app/api?username=lorenzodp-dev&show_icons=true&theme=tokyonight&locale=pt-br&count_private=true"
 />
 
 <img 
