@@ -1,4 +1,4 @@
-# Lorenzo Daniel
+<img src="Banner do README@2x.png" alt="Lorenzo Daniel — Desenvolvimento de Sistemas" width="100%">
 
 **`Em busca da primeira oportunidade!`**
 
